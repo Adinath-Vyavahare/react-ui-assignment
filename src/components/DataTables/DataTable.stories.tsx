@@ -1,5 +1,6 @@
-import type { Meta, StoryObj } from "@storybook/react";
 import DataTable from "./DataTable";
+import type { Column } from "./DataTable";
+import type { Meta, StoryObj } from "@storybook/react";
 
 type User = { id: number; name: string; age: number; city: string };
 
@@ -15,13 +16,13 @@ const columns: Column<User>[] = [
   { key: "city", title: "City", dataIndex: "city" },
 ];
 
-const meta: Meta<typeof DataTable<User>> = {
+const meta: Meta<typeof DataTable> = {
   title: "Components/DataTable",
   component: DataTable,
 };
 export default meta;
 
-type Story = StoryObj<typeof DataTable<User>>;
+type Story = StoryObj<typeof DataTable>;
 
 export const Default: Story = {
   render: () => (

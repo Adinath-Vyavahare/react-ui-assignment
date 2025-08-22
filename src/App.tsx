@@ -1,6 +1,8 @@
 import { useState } from "react";
 import InputField from "./components/InputField/InputField";
 import DataTable from "./components/DataTables/DataTable";
+import type { Column } from "./components/DataTables/DataTable";;
+
 
 type User = { id: number; name: string; age: number; city: string };
 
